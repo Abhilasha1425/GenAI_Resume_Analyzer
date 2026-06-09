@@ -3,6 +3,7 @@
 AI-powered Resume Analyzer using Streamlit, Ollama, Llama3 and Sentence Transformers.
 
 ## Features
+
 - ATS Match Score
 - Semantic Similarity Score
 - Matched Skills Detection
@@ -25,13 +26,13 @@ AI-powered Resume Analyzer using Streamlit, Ollama, Llama3 and Sentence Transfor
 ## Folder Structure
 
 ```
-GenAI_Resume_Analyzer/
+GenAI_Resume_Analyzer
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── utils/
+├── utils
 │     ├── parser.py
 │     ├── text_cleaner.py
 │     ├── jd_matcher.py
@@ -42,4 +43,4 @@ GenAI_Resume_Analyzer/
 
 ## Author
 
-**Abhilasha Anil Lavale**
+Abhilasha Anil Lavale
